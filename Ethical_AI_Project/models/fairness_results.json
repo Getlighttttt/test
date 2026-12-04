@@ -1,0 +1,83 @@
+{
+  "method": "5-fold stratified cross-validation, out-of-fold predictions, equal-opportunity thresholds",
+  "overallRecallAt040": 0.5811,
+  "alertThresholds": {
+    "L": 0.4,
+    "M": 0.3,
+    "H": 0.15
+  },
+  "lowRecallTypes": {
+    "M": 0.48,
+    "H": 0.19
+  },
+  "before": [
+    {
+      "Type": "L",
+      "Threshold": 0.4,
+      "Machines": 6000,
+      "Failures": 235,
+      "Recall": 0.6511,
+      "Precision": 0.8743,
+      "False alarm rate": 0.0038,
+      "Missed failures": 82,
+      "False alarms": 22
+    },
+    {
+      "Type": "M",
+      "Threshold": 0.4,
+      "Machines": 2997,
+      "Failures": 83,
+      "Recall": 0.4819,
+      "Precision": 0.8333,
+      "False alarm rate": 0.0027,
+      "Missed failures": 43,
+      "False alarms": 8
+    },
+    {
+      "Type": "H",
+      "Threshold": 0.4,
+      "Machines": 1003,
+      "Failures": 21,
+      "Recall": 0.1905,
+      "Precision": 0.6667,
+      "False alarm rate": 0.002,
+      "Missed failures": 17,
+      "False alarms": 2
+    }
+  ],
+  "after": [
+    {
+      "Type": "L",
+      "Threshold": 0.4,
+      "Machines": 6000,
+      "Failures": 235,
+      "Recall": 0.6511,
+      "Precision": 0.8743,
+      "False alarm rate": 0.0038,
+      "Missed failures": 82,
+      "False alarms": 22
+    },
+    {
+      "Type": "M",
+      "Threshold": 0.3,
+      "Machines": 2997,
+      "Failures": 83,
+      "Recall": 0.5904,
+      "Precision": 0.7313,
+      "False alarm rate": 0.0062,
+      "Missed failures": 34,
+      "False alarms": 18
+    },
+    {
+      "Type": "H",
+      "Threshold": 0.15,
+      "Machines": 1003,
+      "Failures": 21,
+      "Recall": 0.6667,
+      "Precision": 0.359,
+      "False alarm rate": 0.0255,
+      "Missed failures": 7,
+      "False alarms": 25
+    }
+  ]
+}
