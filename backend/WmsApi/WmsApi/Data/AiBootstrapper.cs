@@ -15,6 +15,40 @@ public static class AiBootstrapper
         script = Regex.Replace(script, @"CREATE UNIQUE INDEX ", "CREATE UNIQUE INDEX IF NOT EXISTS ");
         script = Regex.Replace(script, @"CREATE INDEX ", "CREATE INDEX IF NOT EXISTS ");
         await db.Database.ExecuteSqlRawAsync(script);
+        await db.Database.ExecuteSqlRawAsync(
+            """
+            DO $$
+            BEGIN
+                IF EXISTS (
+                    SELECT 1
+                    FROM information_schema.columns
+                    WHERE table_schema = 'public'
+                    AND table_name = 'AiRecommendations'
+                    AND column_name = 'DeadlineHours'
+                    AND data_type = 'integer'
+                ) THEN
+                    ALTER TABLE "AiRecommendations"
+                    ALTER COLUMN "DeadlineHours"
+                    TYPE double precision
+                    USING "DeadlineHours"::double precision;
+
+                    UPDATE "AiRecommendations" AS r
+                    SET "DeadlineHours" =
+                        (
+                            p."ResultJson"::jsonb
+                            #>> '{recommendation,deadlineHours}'
+                        )::double precision
+                    FROM "AiPredictions" AS p
+                    WHERE r."PredictionId" = p."Id"
+                    AND jsonb_typeof(
+                        p."ResultJson"::jsonb
+                        #> '{recommendation,deadlineHours}'
+                    ) = 'number';
+                END IF;
+            END $$;
+            """
+        );
+
 
         if (await db.Equipment.AnyAsync()) return;
 

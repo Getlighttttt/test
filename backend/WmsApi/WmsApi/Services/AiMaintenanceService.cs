@@ -122,7 +122,7 @@ public class AiMaintenanceService
                 Title = Str(r, "title"),
                 Description = Str(r, "description"),
                 Priority = (int)Dbl(r, "priority"),
-                DeadlineHours = r.TryGetProperty("deadlineHours", out var dh) && dh.ValueKind == JsonValueKind.Number ? (int)dh.GetDouble() : null,
+                DeadlineHours = r.TryGetProperty("deadlineHours", out var dh) && dh.ValueKind == JsonValueKind.Number ? dh.GetDouble() : null,
                 EstimatedCostEur = Dbl(r, "estimatedActionCostEur"),
                 EstimatedDowntimeHours = Dbl(r, "estimatedDowntimeHours"),
                 ExpectedSavingEur = Dbl(r, "expectedSavingEur"),

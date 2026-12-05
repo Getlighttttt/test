@@ -83,7 +83,7 @@ public class AiRecommendation
     public string Title { get; set; } = "";
     public string Description { get; set; } = "";
     public int Priority { get; set; }                // 1 (most urgent) .. 5
-    public int? DeadlineHours { get; set; }
+    public double? DeadlineHours { get; set; }
     public double EstimatedCostEur { get; set; }
     public double EstimatedDowntimeHours { get; set; }
     public double ExpectedSavingEur { get; set; }

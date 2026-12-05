@@ -36,6 +36,18 @@ function Layout({ children }) {
         { to: '/dashboard/quarantine', label: 'Quarantine' },
         { to: '/dashboard/requests', label: 'Requests' },
         { to: '/dashboard/lines', label: 'Production Lines' },
+        {
+            to: '/dashboard/maintenance',
+            label: 'Predictive Maintenance'
+        },
+        {
+            to: '/dashboard/maintenance/equipment',
+            label: 'Equipment Analysis'
+        },
+        {
+            to: '/dashboard/maintenance/recommendations',
+            label: 'Maintenance Recommendations'
+        },
     ];
 
     let menu = [];

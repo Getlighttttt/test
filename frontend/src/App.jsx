@@ -13,6 +13,9 @@ import QuarantineCases from './pages/QuarantineCases.jsx';
 import Requests from './pages/Requests.jsx';
 import LineInventory from './pages/LineInventory.jsx';
 import Consumption from './pages/Consumption.jsx';
+import MaintenanceDashboard from './pages/maintenance/MaintenanceDashboard.jsx';
+import EquipmentAnalysis from './pages/maintenance/EquipmentAnalysis.jsx';
+import MaintenanceRecommendations from './pages/maintenance/MaintenanceRecommendations.jsx';
 
 function App() {
   const [count, setCount] = useState(0)
@@ -78,6 +81,24 @@ function App() {
       <Route path="/dashboard/requests" element={
         <ProtectedRoute role="Dispecer">
         <Layout><Requests /></Layout>
+        </ProtectedRoute>
+      } />
+
+      <Route path="/dashboard/maintenance" element={
+          <ProtectedRoute role="Dispecer">
+          <Layout><MaintenanceDashboard /></Layout>
+        </ProtectedRoute>
+      } />
+
+      <Route path="/dashboard/maintenance/equipment" element={
+        <ProtectedRoute role="Dispecer">
+          <Layout><EquipmentAnalysis /></Layout>
+        </ProtectedRoute>
+      } />
+
+      <Route path="/dashboard/maintenance/recommendations" element={
+        <ProtectedRoute role="Dispecer">
+          <Layout><MaintenanceRecommendations /></Layout>
         </ProtectedRoute>
       } />
     </Routes>

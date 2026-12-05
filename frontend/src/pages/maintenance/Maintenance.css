@@ -1,0 +1,748 @@
+
+.maintenance-page {
+    --maintenance-blue: #2563eb;
+    --maintenance-green: #16a34a;
+    --maintenance-yellow: #ca8a04;
+    --maintenance-orange: #ea580c;
+    --maintenance-red: #dc2626;
+    --maintenance-gray: #94a3b8;
+}
+
+.maintenance-page .maintenance-subtitle {
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.maintenance-service-status {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: #475569;
+    font-size: 14px;
+    margin: 18px 0;
+}
+
+.maintenance-service-status small {
+    color: #64748b;
+    margin-left: auto;
+}
+
+.maintenance-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.maintenance-dot.online {
+    background: var(--maintenance-green);
+    box-shadow: 0 0 0 4px #dcfce7;
+}
+
+.maintenance-dot.offline {
+    background: var(--maintenance-red);
+    box-shadow: 0 0 0 4px #fee2e2;
+}
+
+.maintenance-page .tiles {
+    margin: 24px 0;
+}
+
+.maintenance-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 22px 0;
+}
+
+.maintenance-page .maintenance-primary {
+    background: var(--maintenance-blue);
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 11px 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.maintenance-page .maintenance-primary:hover {
+    background: #1d4ed8;
+}
+
+.maintenance-page button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.maintenance-page .card {
+    margin-bottom: 20px;
+}
+
+.maintenance-success {
+    background: #dcfce7;
+    border: 1px solid #bbf7d0;
+    color: #166534;
+    padding: 14px;
+    border-radius: 8px;
+    margin: 16px 0;
+}
+
+.maintenance-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.maintenance-secondary {
+    font-size: 12px;
+    color: #64748b;
+    margin-top: 5px;
+}
+
+.maintenance-risk-cell {
+    min-width: 100px;
+    max-width: 160px;
+}
+
+.maintenance-risk-track {
+    background: #e2e8f0;
+    height: 8px;
+    overflow: hidden;
+    border-radius: 10px;
+    margin-top: 6px;
+}
+
+.maintenance-risk-fill {
+    height: 100%;
+    border-radius: 10px;
+    transition: width 0.3s ease;
+}
+
+.maintenance-risk-fill.maintenance-risk-low {
+    background: var(--maintenance-green);
+}
+
+.maintenance-risk-fill.maintenance-risk-medium {
+    background: var(--maintenance-yellow);
+}
+
+.maintenance-risk-fill.maintenance-risk-high {
+    background: var(--maintenance-orange);
+}
+
+.maintenance-risk-fill.maintenance-risk-critical {
+    background: var(--maintenance-red);
+}
+
+.maintenance-risk-fill.maintenance-risk-unknown {
+    background: var(--maintenance-gray);
+}
+
+.maintenance-badge,
+.maintenance-status {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 6px 10px;
+    border-radius: 6px;
+    white-space: nowrap;
+}
+
+.maintenance-badge.maintenance-risk-low {
+    color: #166534;
+    background: #dcfce7;
+}
+
+.maintenance-badge.maintenance-risk-medium {
+    color: #854d0e;
+    background: #fef9c3;
+}
+
+.maintenance-badge.maintenance-risk-high {
+    color: #9a3412;
+    background: #ffedd5;
+}
+
+.maintenance-badge.maintenance-risk-critical {
+    color: #b91c1c;
+    background: #fee2e2;
+}
+
+.maintenance-badge.maintenance-risk-unknown {
+    color: #475569;
+    background: #e2e8f0;
+}
+
+.maintenance-distribution {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(140px, 1fr)
+    );
+    gap: 20px;
+    padding: 8px 0;
+}
+
+.maintenance-distribution-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    color: #475569;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.maintenance-status.pending_approval {
+    color: #92400e;
+    background: #fef3c7;
+}
+
+.maintenance-status.approved {
+    color: #1e40af;
+    background: #dbeafe;
+}
+
+.maintenance-status.completed {
+    color: #166534;
+    background: #dcfce7;
+}
+
+.maintenance-status.rejected {
+    color: #b91c1c;
+    background: #fee2e2;
+}
+
+.maintenance-status.informational,
+.maintenance-status.superseded {
+    color: #475569;
+    background: #e2e8f0;
+}
+
+.maintenance-notice {
+    border-left: 4px solid #2563eb;
+}
+
+.maintenance-notice p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+    .maintenance-service-status small {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .maintenance-distribution {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+
+/* ==========================================
+   Equipment Analysis
+   ========================================== */
+
+.maintenance-select {
+    width: 100%;
+    max-width: 650px;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: white;
+    color: #0f172a;
+    font-size: 15px;
+}
+
+.maintenance-equipment-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 14px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.maintenance-reading-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(180px, 1fr)
+    );
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.maintenance-reading {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background: #f8fafc;
+    padding: 14px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.maintenance-reading label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #475569;
+}
+
+.maintenance-reading input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 16px;
+    background: white;
+    color: #0f172a;
+}
+
+.maintenance-reading input:disabled {
+    opacity: 1;
+    color: #0f172a;
+    background: #f1f5f9;
+    cursor: default;
+}
+
+.maintenance-reading small {
+    color: #64748b;
+    font-size: 11px;
+}
+
+.maintenance-prediction-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin: 20px 0 12px;
+}
+
+.maintenance-big-risk {
+    font-size: 38px;
+    font-weight: 750;
+    color: #0f172a;
+    margin-top: 5px;
+}
+
+.maintenance-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(165px, 1fr)
+    );
+    gap: 14px;
+    margin: 24px 0;
+}
+
+.maintenance-detail-grid > div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 16px;
+    border: 1px solid #e2e8f0;
+    background: #f8fafc;
+    border-radius: 8px;
+}
+
+.maintenance-detail-grid span {
+    font-size: 12px;
+    color: #64748b;
+}
+
+.maintenance-detail-grid strong {
+    color: #0f172a;
+    font-size: 16px;
+    overflow-wrap: anywhere;
+}
+
+/* SHAP Explainability */
+
+.shap-chart {
+    margin-top: 20px;
+}
+
+.shap-baseline {
+    padding: 12px 14px;
+    background: #f1f5f9;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.shap-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.shap-legend span {
+    display: flex;
+    gap: 7px;
+    align-items: center;
+    font-size: 12px;
+    color: #475569;
+}
+
+.shap-legend i {
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+}
+
+.shap-positive {
+    background: #dc2626;
+}
+
+.shap-negative {
+    background: #2563eb;
+}
+
+.shap-factor {
+    margin-bottom: 22px;
+}
+
+.shap-factor-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    margin-bottom: 9px;
+}
+
+.shap-diverging-bar {
+    display: flex;
+    background: #f1f5f9;
+    border-radius: 5px;
+    overflow: hidden;
+    height: 18px;
+    margin-bottom: 6px;
+}
+
+.shap-half {
+    width: 50%;
+    display: flex;
+}
+
+.shap-half.left {
+    justify-content: flex-end;
+    border-right: 1px solid #94a3b8;
+}
+
+.shap-half.right {
+    justify-content: flex-start;
+}
+
+.shap-bar {
+    height: 100%;
+}
+
+.shap-summary {
+    background: #eff6ff;
+    border-left: 4px solid #2563eb;
+    padding: 16px;
+    border-radius: 5px;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* Diagnosis and recommendations */
+
+.maintenance-diagnosis {
+    border-left: 4px solid #64748b;
+    padding: 16px;
+    border-radius: 6px;
+    background: #f8fafc;
+}
+
+.maintenance-diagnosis h4 {
+    margin-top: 0;
+}
+
+.maintenance-recommendation-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.maintenance-reasons {
+    padding-left: 22px;
+    line-height: 1.8;
+    font-size: 14px;
+    color: #475569;
+}
+
+.maintenance-warning-panel,
+.maintenance-info-panel {
+    padding: 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.maintenance-warning-panel {
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    color: #92400e;
+}
+
+.maintenance-info-panel {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    color: #1e40af;
+}
+
+.maintenance-flag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    background: #fef3c7;
+    color: #92400e;
+    padding: 5px 9px;
+    border-radius: 5px;
+    margin: 4px;
+}
+
+.maintenance-equipment-link {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.maintenance-equipment-link:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .maintenance-reading-grid,
+    .maintenance-detail-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .maintenance-big-risk {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .maintenance-reading-grid,
+    .maintenance-detail-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* ==========================================
+   Maintenance Recommendations
+   ========================================== */
+
+.recommendation-filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 16px;
+    margin: 18px 0;
+}
+
+.recommendation-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+    min-width: 180px;
+}
+
+.recommendation-field label,
+.recommendation-modal label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #475569;
+}
+
+.recommendation-field select,
+.recommendation-field input {
+    width: 100%;
+    box-sizing: border-box;
+    background: white;
+    color: #0f172a;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    padding: 11px 12px;
+    font-size: 14px;
+}
+
+.recommendation-card {
+    border-left: 4px solid #cbd5e1;
+}
+
+.recommendation-card.recommendation-pending {
+    border-left-color: #d97706;
+}
+
+.recommendation-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.recommendation-title {
+    margin-top: 20px;
+    margin-bottom: 12px;
+    font-size: 17px;
+}
+
+.recommendation-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 16px 0;
+    font-size: 12px;
+    color: #64748b;
+}
+
+.recommendation-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    border-top: 1px solid #e2e8f0;
+    margin-top: 24px;
+    padding-top: 18px;
+}
+
+.maintenance-page .recommendation-approve,
+.maintenance-page .recommendation-reject {
+    padding: 11px 20px;
+    font-size: 14px;
+    border-radius: 7px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.maintenance-page .recommendation-approve {
+    background: #16a34a;
+    color: white;
+    border: 1px solid #16a34a;
+}
+
+.maintenance-page .recommendation-approve:hover {
+    background: #15803d;
+}
+
+.maintenance-page .recommendation-reject {
+    background: white;
+    color: #b91c1c;
+    border: 1px solid #fca5a5;
+}
+
+.maintenance-page .recommendation-reject:hover {
+    background: #fee2e2;
+}
+
+.recommendation-decision-info {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 16px;
+    margin-top: 20px;
+}
+
+.recommendation-decision-info h4 {
+    margin-top: 0;
+}
+
+.recommendation-decision-info p {
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 6px 0;
+    overflow-wrap: anywhere;
+}
+
+/* Human decision modal */
+
+.recommendation-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(15, 23, 42, 0.55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.recommendation-modal {
+    background: white;
+    color: #0f172a;
+    border-radius: 12px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.18);
+    width: 100%;
+    max-width: 540px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 28px;
+    box-sizing: border-box;
+}
+
+.recommendation-modal h2 {
+    margin-top: 0;
+    font-size: 22px;
+}
+
+.recommendation-modal p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.recommendation-modal form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.recommendation-modal textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 14px;
+    resize: vertical;
+    min-height: 100px;
+}
+
+.recommendation-modal textarea:focus {
+    outline: 2px solid #93c5fd;
+    border-color: #2563eb;
+}
+
+.recommendation-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+    .recommendation-filters {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .recommendation-modal {
+        padding: 18px;
+    }
+}

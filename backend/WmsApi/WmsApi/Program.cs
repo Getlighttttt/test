@@ -60,7 +60,8 @@ using (var scope = app.Services.CreateScope())
 {
     var db1 = scope.ServiceProvider.GetRequiredService<Db1Context>();
     db1.Database.EnsureCreated();
-
+    await MasterDataBootstrapper.EnsureAsync(db1);
+    
     try
     {
         var ai = scope.ServiceProvider.GetRequiredService<AiDbContext>();
