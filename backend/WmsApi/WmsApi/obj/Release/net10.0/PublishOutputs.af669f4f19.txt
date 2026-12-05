@@ -1,0 +1,16 @@
+C:\Users\Someone\Desktop\WMS\publish-wms\WmsApi.exe
+C:\Users\Someone\Desktop\WMS\publish-wms\appsettings.Development.json
+C:\Users\Someone\Desktop\WMS\publish-wms\appsettings.json
+C:\Users\Someone\Desktop\WMS\publish-wms\WmsApi.dll
+C:\Users\Someone\Desktop\WMS\publish-wms\WmsApi.deps.json
+C:\Users\Someone\Desktop\WMS\publish-wms\WmsApi.runtimeconfig.json
+C:\Users\Someone\Desktop\WMS\publish-wms\WmsApi.pdb
+C:\Users\Someone\Desktop\WMS\publish-wms\Microsoft.EntityFrameworkCore.dll
+C:\Users\Someone\Desktop\WMS\publish-wms\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Someone\Desktop\WMS\publish-wms\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Someone\Desktop\WMS\publish-wms\Microsoft.OpenApi.dll
+C:\Users\Someone\Desktop\WMS\publish-wms\Npgsql.dll
+C:\Users\Someone\Desktop\WMS\publish-wms\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\Someone\Desktop\WMS\publish-wms\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Someone\Desktop\WMS\publish-wms\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Someone\Desktop\WMS\publish-wms\Swashbuckle.AspNetCore.SwaggerUI.dll
