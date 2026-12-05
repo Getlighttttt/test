@@ -30,12 +30,17 @@ function Layout({ children }) {
         { to: '/tsd/quarantine', label: 'Quarantine / Reject' },
     ];
 
+   
     const dispecerMenu = [
         { to: '/dashboard', label: 'Dashboard' },
         { to: '/dashboard/deviations', label: 'Deviations' },
         { to: '/dashboard/quarantine', label: 'Quarantine' },
         { to: '/dashboard/requests', label: 'Requests' },
         { to: '/dashboard/lines', label: 'Production Lines' },
+        {
+            to: '/dashboard/material-shortage',
+            label: 'AI Material Shortage'
+        },
         {
             to: '/dashboard/maintenance',
             label: 'Predictive Maintenance'
@@ -53,6 +58,7 @@ function Layout({ children }) {
             label: 'AI Ethics & Audit'
         },
     ];
+
 
     let menu = [];
     if (user?.role === 'Skladnik') menu = skladnikMenu;
