@@ -1,7 +1,0 @@
-.shortage-page .shortage-auto { display: flex; align-items: center; gap: 8px; margin-left: auto; font-size: 13px; color: #475569; }
-.shortage-page .shortage-actions { display: flex; flex-wrap: wrap; gap: 8px; }
-.shortage-page table td { vertical-align: top; overflow-wrap: anywhere; }
-.shortage-page .maintenance-table-wrapper table { min-width: 760px; }
-.shortage-page .maintenance-service-status small { margin-left: auto; }
-.shortage-page .ethics-pagination { display: flex; align-items: center; justify-content: center; gap: 16px; margin-top: 20px; }
-@media (max-width: 600px) { .shortage-page .shortage-auto { margin-left: 0; } }

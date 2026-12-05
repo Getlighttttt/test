@@ -57,6 +57,19 @@ public static class MasterDataBootstrapper
             """
         );
 
+        await db.Database.ExecuteSqlRawAsync(
+            """
+            CREATE TABLE IF NOT EXISTS "OptionalFeedback" (
+                "UserId" integer PRIMARY KEY
+                    REFERENCES "Users" ("Id") ON DELETE CASCADE,
+                "Rating" integer NOT NULL
+                    CHECK ("Rating" BETWEEN 1 AND 5),
+                "PolicyVersion" text NOT NULL,
+                "ConsentedAt" timestamp with time zone NOT NULL
+            );
+            """
+        );
+
         if (!await db.ProductionLines.AnyAsync())
         {
             db.ProductionLines.AddRange(

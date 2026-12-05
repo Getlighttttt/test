@@ -59,7 +59,7 @@ public class AiMaintenanceController : ControllerBase
         summary = p.Summary
     };
 
-    private static object RecommendationDto(AiRecommendation r, string? equipmentCode = null, string? equipmentName = null) => new
+    private object RecommendationDto(AiRecommendation r, string? equipmentCode = null, string? equipmentName = null) => new
     {
         id = r.Id,
         predictionId = r.PredictionId,
@@ -78,9 +78,13 @@ public class AiMaintenanceController : ControllerBase
         oversightNotes = r.OversightNotes,
         status = r.Status,
         createdAt = r.CreatedAt,
-        decidedBy = r.DecidedBy,
+        decidedBy = User.IsInRole("Dispecer")
+            ? r.DecidedBy : null,
+
         decidedAt = r.DecidedAt,
-        decisionReason = r.DecisionReason
+
+        decisionReason = User.IsInRole("Dispecer")
+            ? r.DecisionReason : null
     };
 
     private IActionResult AiError(AiUnavailableException ex) =>
