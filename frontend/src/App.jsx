@@ -16,6 +16,7 @@ import Consumption from './pages/Consumption.jsx';
 import MaintenanceDashboard from './pages/maintenance/MaintenanceDashboard.jsx';
 import EquipmentAnalysis from './pages/maintenance/EquipmentAnalysis.jsx';
 import MaintenanceRecommendations from './pages/maintenance/MaintenanceRecommendations.jsx';
+import AiEthics from './pages/maintenance/AiEthics.jsx';
 
 function App() {
   const [count, setCount] = useState(0)
@@ -99,6 +100,11 @@ function App() {
       <Route path="/dashboard/maintenance/recommendations" element={
         <ProtectedRoute role="Dispecer">
           <Layout><MaintenanceRecommendations /></Layout>
+        </ProtectedRoute>
+      } />
+      <Route path="/dashboard/maintenance/ethics" element={
+        <ProtectedRoute role="Dispecer">
+          <Layout><AiEthics /></Layout>
         </ProtectedRoute>
       } />
     </Routes>

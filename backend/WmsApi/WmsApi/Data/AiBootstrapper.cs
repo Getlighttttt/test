@@ -15,6 +15,8 @@ public static class AiBootstrapper
         script = Regex.Replace(script, @"CREATE UNIQUE INDEX ", "CREATE UNIQUE INDEX IF NOT EXISTS ");
         script = Regex.Replace(script, @"CREATE INDEX ", "CREATE INDEX IF NOT EXISTS ");
         await db.Database.ExecuteSqlRawAsync(script);
+
+        
         await db.Database.ExecuteSqlRawAsync(
             """
             DO $$
@@ -36,18 +38,25 @@ public static class AiBootstrapper
                     SET "DeadlineHours" =
                         (
                             p."ResultJson"::jsonb
-                            #>> '{recommendation,deadlineHours}'
+                            -> 'recommendation'
+                            ->> 'deadlineHours'
                         )::double precision
                     FROM "AiPredictions" AS p
                     WHERE r."PredictionId" = p."Id"
                     AND jsonb_typeof(
                         p."ResultJson"::jsonb
-                        #> '{recommendation,deadlineHours}'
+                        -> 'recommendation'
+                        -> 'deadlineHours'
                     ) = 'number';
                 END IF;
             END $$;
             """
         );
+
+        logger.LogInformation(
+            "AI maintenance deadline schema verified."
+        );
+
 
 
         if (await db.Equipment.AnyAsync()) return;

@@ -48,6 +48,10 @@ function Layout({ children }) {
             to: '/dashboard/maintenance/recommendations',
             label: 'Maintenance Recommendations'
         },
+        {
+            to: '/dashboard/maintenance/ethics',
+            label: 'AI Ethics & Audit'
+        },
     ];
 
     let menu = [];
