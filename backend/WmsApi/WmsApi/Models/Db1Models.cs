@@ -43,6 +43,7 @@ public class Product
     public string Code { get; set; } = "";   
     public string Name { get; set; } = "";
     public string Unit { get; set; } = "ks";
+    public bool IsActive { get; set; } = true;
 }
 
 public class Location
@@ -125,7 +126,6 @@ public class ReplenishmentRequest
     public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
 }
 
-// Podproces 23
 public class QuarantineCase
 {
     public int Id { get; set; }
@@ -164,4 +164,13 @@ public class AiAuditLog
     public string? ActorUsername { get; set; }
     public string? ActorRole { get; set; }
     public DateTime Timestamp { get; set; } = DateTime.UtcNow;
+}
+
+public class ProductionLine
+{
+    public int Id { get; set; }
+    public string Code { get; set; } = "";
+    public string Name { get; set; } = "";
+    public string Location { get; set; } = "";
+    public bool IsActive { get; set; } = true;
 }

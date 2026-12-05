@@ -20,6 +20,7 @@ public class Db1Context : DbContext
     public DbSet<QuarantineCase> QuarantineCases => Set<QuarantineCase>();
     public DbSet<Alert> Alerts => Set<Alert>();
     public DbSet<AiAuditLog> AiAuditLogs => Set<AiAuditLog>();
+    public DbSet<ProductionLine> ProductionLines => Set<ProductionLine>();
 
     protected override void OnModelCreating(ModelBuilder b)
     {

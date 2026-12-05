@@ -1,0 +1,12 @@
+# Participant 2 (ai_module + notebook 02).
+# scikit-learn MUST match the version that saved the model of participant 1 (1.7.2),
+# otherwise joblib.load warns and results may differ.
+scikit-learn==1.7.2
+pandas>=2.0
+numpy>=1.24
+joblib>=1.3
+shap>=0.45
+matplotlib>=3.7
+seaborn>=0.12
+jupyter
+pytest
