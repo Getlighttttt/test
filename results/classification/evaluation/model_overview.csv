@@ -1,0 +1,8 @@
+method,model,predictor_set,parameters,cv_accuracy,cv_accuracy_std,train_accuracy,test_accuracy,test_auc
+mlp,Neurónová sieť (MLP),P02,"{""transform"": ""passthrough"", ""model__learning_rate_init"": 0.003, ""model__hidden_layer_sizes"": [256, 128], ""model__batch_size"": 256, ""model__alpha"": 0.01}",0.8869005102040817,0.00348347417922841,0.9592219387755102,0.8952551020408164,0.992618669309102
+hgb,Gradient boosting (HGB),P02,"{""model__min_samples_leaf"": 20, ""model__max_leaf_nodes"": 15, ""model__learning_rate"": 0.06, ""model__l2_regularization"": 1.0}",0.8862500000000001,0.00327897926476246,0.9690051020408164,0.8861734693877551,0.9914381816111634
+knn,k-NN,P02,"{""model__n_neighbors"": 51, ""model__weights"": ""distance"", ""transform"": ""power_b""}",0.8696938775510205,0.0032630133851273427,1.0,0.8721938775510204,0.9880167838013458
+qda,QDA,P02,"{""model__reg_param"": 0.001, ""transform"": ""power_b""}",0.8433290816326531,0.004692525592789403,0.8446811224489796,0.8373979591836734,0.9822605804417038
+logreg,Logistická regresia,P02,"{""model__C"": 1.0, ""transform"": ""power_b""}",0.7155102040816327,0.004580733457964057,0.7162117346938776,0.7167857142857142,0.9457933380861806
+tree,Rozhodovací strom,P02,"{""model__criterion"": ""gini"", ""model__max_depth"": 15, ""model__min_samples_leaf"": 20}",0.7103061224489796,0.004305786934409463,0.7710204081632653,0.7160204081632653,0.9306127016112198
+dummy,Majoritný (referencia),P02,{},0.16732142857142857,3.1243491617136146e-05,0.16732142857142857,0.16673469387755102,0.5

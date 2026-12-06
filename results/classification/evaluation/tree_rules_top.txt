@@ -1,0 +1,94 @@
+|--- f_09 <= 11.50
+|   |--- f_07 <= 5.50
+|   |   |--- f_12 <= 6.50
+|   |   |   |--- f_11 <= 8.50
+|   |   |   |   |--- f_09 <= 5.50
+|   |   |   |   |   |--- truncated branch of depth 11
+|   |   |   |   |--- f_09 >  5.50
+|   |   |   |   |   |--- truncated branch of depth 11
+|   |   |   |--- f_11 >  8.50
+|   |   |   |   |--- f_12 <= 3.50
+|   |   |   |   |   |--- truncated branch of depth 11
+|   |   |   |   |--- f_12 >  3.50
+|   |   |   |   |   |--- truncated branch of depth 11
+|   |   |--- f_12 >  6.50
+|   |   |   |--- f_10 <= 9.50
+|   |   |   |   |--- f_12 <= 13.50
+|   |   |   |   |   |--- truncated branch of depth 11
+|   |   |   |   |--- f_12 >  13.50
+|   |   |   |   |   |--- truncated branch of depth 11
+|   |   |   |--- f_10 >  9.50
+|   |   |   |   |--- f_12 <= 15.50
+|   |   |   |   |   |--- truncated branch of depth 11
+|   |   |   |   |--- f_12 >  15.50
+|   |   |   |   |   |--- truncated branch of depth 9
+|   |--- f_07 >  5.50
+|   |   |--- f_10 <= 8.50
+|   |   |   |--- f_12 <= 3.50
+|   |   |   |   |--- f_23 <= -1.20
+|   |   |   |   |   |--- truncated branch of depth 8
+|   |   |   |   |--- f_23 >  -1.20
+|   |   |   |   |   |--- truncated branch of depth 11
+|   |   |   |--- f_12 >  3.50
+|   |   |   |   |--- f_23 <= -0.02
+|   |   |   |   |   |--- truncated branch of depth 11
+|   |   |   |   |--- f_23 >  -0.02
+|   |   |   |   |   |--- truncated branch of depth 11
+|   |   |--- f_10 >  8.50
+|   |   |   |--- f_09 <= 6.50
+|   |   |   |   |--- f_11 <= 2.50
+|   |   |   |   |   |--- truncated branch of depth 10
+|   |   |   |   |--- f_11 >  2.50
+|   |   |   |   |   |--- truncated branch of depth 11
+|   |   |   |--- f_09 >  6.50
+|   |   |   |   |--- f_12 <= 5.50
+|   |   |   |   |   |--- truncated branch of depth 11
+|   |   |   |   |--- f_12 >  5.50
+|   |   |   |   |   |--- truncated branch of depth 11
+|--- f_09 >  11.50
+|   |--- f_08 <= 4.50
+|   |   |--- f_09 <= 15.50
+|   |   |   |--- f_07 <= 5.50
+|   |   |   |   |--- f_10 <= 1.50
+|   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |--- f_10 >  1.50
+|   |   |   |   |   |--- truncated branch of depth 11
+|   |   |   |--- f_07 >  5.50
+|   |   |   |   |--- f_10 <= 5.50
+|   |   |   |   |   |--- truncated branch of depth 8
+|   |   |   |   |--- f_10 >  5.50
+|   |   |   |   |   |--- truncated branch of depth 11
+|   |   |--- f_09 >  15.50
+|   |   |   |--- f_08 <= 3.50
+|   |   |   |   |--- f_11 <= 10.50
+|   |   |   |   |   |--- truncated branch of depth 11
+|   |   |   |   |--- f_11 >  10.50
+|   |   |   |   |   |--- truncated branch of depth 8
+|   |   |   |--- f_08 >  3.50
+|   |   |   |   |--- f_26 <= 0.12
+|   |   |   |   |   |--- truncated branch of depth 10
+|   |   |   |   |--- f_26 >  0.12
+|   |   |   |   |   |--- truncated branch of depth 6
+|   |--- f_08 >  4.50
+|   |   |--- f_12 <= 7.50
+|   |   |   |--- f_11 <= 10.50
+|   |   |   |   |--- f_10 <= 5.50
+|   |   |   |   |   |--- truncated branch of depth 11
+|   |   |   |   |--- f_10 >  5.50
+|   |   |   |   |   |--- truncated branch of depth 11
+|   |   |   |--- f_11 >  10.50
+|   |   |   |   |--- f_07 <= 4.50
+|   |   |   |   |   |--- truncated branch of depth 7
+|   |   |   |   |--- f_07 >  4.50
+|   |   |   |   |   |--- truncated branch of depth 11
+|   |   |--- f_12 >  7.50
+|   |   |   |--- f_13 <= 4.50
+|   |   |   |   |--- f_10 <= 9.50
+|   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |--- f_10 >  9.50
+|   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- f_13 >  4.50
+|   |   |   |   |--- f_08 <= 6.50
+|   |   |   |   |   |--- truncated branch of depth 9
+|   |   |   |   |--- f_08 >  6.50
+|   |   |   |   |   |--- truncated branch of depth 9

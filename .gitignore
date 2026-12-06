@@ -1,9 +1,47 @@
-bin/
-obj/
-.vs/
-node_modules/
-dist/
-*.user
-*~
+
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# Datasets
+data/raw/
+data/processed/
+
+# Experiment checkpoints
+**/checkpoints/
+
+# Integration test outputs
+results/*_smoke/
+
+# Generated observation-level diagnostics
+results/**/train_assignments.csv
+results/**/test_assignments.csv
+results/**/validation_assignments.csv
+results/**/validation_structure.csv
+
+# Temporary files
+*.tmp
+*.log
+
+# Local configuration
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Microsoft Office temporary files
+~$*
+
+.ruff_cache/

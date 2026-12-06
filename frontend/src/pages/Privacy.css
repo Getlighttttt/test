@@ -1,5 +1,0 @@
-.privacy-page { width: 100%; max-width: 1000px; }
-.privacy-page p { line-height: 1.65; }
-.privacy-page button:disabled { opacity: .5; cursor: not-allowed; }
-.privacy-page .check { align-items: flex-start; }
-.privacy-page .check input { flex-shrink: 0; margin-top: 3px; }

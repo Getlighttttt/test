@@ -1,0 +1,7 @@
+model_a,model_b,only_a_correct,only_b_correct,mcnemar_p
+mlp,hgb,990,812,3.0089911845829772e-05
+mlp,knn,1264,812,2.857582773986901e-23
+mlp,qda,1923,789,3.624103739129882e-108
+mlp,logreg,4260,762,0.0
+mlp,tree,4225,712,0.0
+mlp,dummy,14645,366,0.0

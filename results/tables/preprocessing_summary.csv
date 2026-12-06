@@ -1,0 +1,17 @@
+version,feature_set,scaling,log,engineering,pca,train_rows,test_rows,output_features,explained_variance
+V01,all,none,False,False,False,78400,19600,29,
+V02,all,standard,False,False,False,78400,19600,29,
+V03,all,robust,False,False,False,78400,19600,29,
+V04,all,standard,True,False,False,78400,19600,29,
+V05,bd,none,False,False,False,78400,19600,14,
+V06,bd,standard,False,False,False,78400,19600,14,
+V07,bd,robust,False,False,False,78400,19600,14,
+V08,bd,standard,True,False,False,78400,19600,14,
+V09,b,standard,False,False,False,78400,19600,7,
+V10,d,standard,False,False,False,78400,19600,7,
+V11,ac,standard,False,False,False,78400,19600,15,
+V12,bd,standard,False,True,False,78400,19600,19,
+V13,bd,standard,False,False,0.95,78400,19600,13,0.9753551326173993
+V14,all,standard,False,False,0.95,78400,19600,27,0.9653289917588908
+V15,b,none,False,False,False,78400,19600,7,
+V16,d,none,False,False,False,78400,19600,7,

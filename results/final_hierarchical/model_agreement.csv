@@ -1,0 +1,5 @@
+split,baseline,ari
+train,gmm_cluster,0.042197927699513145
+train,kmeans_cluster,0.11970703608739341
+test,gmm_cluster,0.040025015395507894
+test,kmeans_cluster,0.1175994764982267

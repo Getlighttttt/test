@@ -1,0 +1,2 @@
+method,mean_fit_time,mean_score_time,mean_test_accuracy,std_test_accuracy,mean_train_accuracy,mean_test_balanced_accuracy,std_test_balanced_accuracy,mean_train_balanced_accuracy,mean_test_f1_macro,std_test_f1_macro,mean_train_f1_macro,mean_test_roc_auc_ovr,std_test_roc_auc_ovr,mean_train_roc_auc_ovr,rank_test_accuracy
+dummy,0.02224416732788086,0.0383659839630127,0.16732142857142857,3.1243491617136146e-05,0.16732142857142857,0.14285714285714285,0.0,0.14285714285714285,0.04095369199450498,6.551116882701749e-06,0.04095369215888768,0.5,0.0,0.5,1
