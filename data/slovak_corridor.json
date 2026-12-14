@@ -1,0 +1,1201 @@
+{
+  "meta": {
+    "provenance": "hand_crafted_synthetic",
+    "source": "Synthetic ZSSK-shaped corridor (Košice–Bratislava), densified",
+    "note": "Not a verbatim ZSSK GTFS dump. Topology and timing mimic the corridor; scripts/parse_gtfs.py can replace this file from real stops/trips/stop_times. Original verification trains IC521, R801, EC125, EN477 keep their key OD times.",
+    "day": "D",
+    "time_unit": "minutes since 00:00 of day D",
+    "stations_corridor": [
+      "Košice",
+      "Prešov",
+      "Poprad-Tatry",
+      "Liptovský Mikuláš",
+      "Vrútky",
+      "Žilina",
+      "Považská Bystrica",
+      "Trenčín",
+      "Trnava",
+      "Leopoldov",
+      "Bratislava"
+    ],
+    "n_trips": 41,
+    "train_ids": [
+      "IC521",
+      "R801",
+      "EC125",
+      "R810",
+      "Os4210",
+      "IC512",
+      "EN477",
+      "R720",
+      "R845",
+      "Os4301",
+      "EC130",
+      "IC522",
+      "IC524",
+      "IC526",
+      "R802",
+      "EC126",
+      "R806",
+      "EC129",
+      "R803",
+      "EC127",
+      "R804",
+      "R860",
+      "Os4310",
+      "R820",
+      "EC128",
+      "R811",
+      "EC141",
+      "R812",
+      "EC142",
+      "R813",
+      "EC143",
+      "R814",
+      "EC144",
+      "R815",
+      "EC145",
+      "Os4501",
+      "Os4502",
+      "R870",
+      "EC131",
+      "R730",
+      "Os4600"
+    ]
+  },
+  "stations": [
+    {
+      "id": "KE",
+      "name": "Košice"
+    },
+    {
+      "id": "PO",
+      "name": "Prešov"
+    },
+    {
+      "id": "PP",
+      "name": "Poprad-Tatry"
+    },
+    {
+      "id": "LM",
+      "name": "Liptovský Mikuláš"
+    },
+    {
+      "id": "VR",
+      "name": "Vrútky"
+    },
+    {
+      "id": "ZA",
+      "name": "Žilina"
+    },
+    {
+      "id": "PB",
+      "name": "Považská Bystrica"
+    },
+    {
+      "id": "TN",
+      "name": "Trenčín"
+    },
+    {
+      "id": "TT",
+      "name": "Trnava"
+    },
+    {
+      "id": "LE",
+      "name": "Leopoldov"
+    },
+    {
+      "id": "BA",
+      "name": "Bratislava"
+    }
+  ],
+  "trips": [
+    {
+      "train_id": "IC521",
+      "name": "Direct morning IC Košice→Bratislava (slow direct)",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Košice",
+          "arrival": 475,
+          "departure": 480
+        },
+        {
+          "station": "Prešov",
+          "arrival": 510,
+          "departure": 512
+        },
+        {
+          "station": "Poprad-Tatry",
+          "arrival": 555,
+          "departure": 557
+        },
+        {
+          "station": "Liptovský Mikuláš",
+          "arrival": 575,
+          "departure": 577
+        },
+        {
+          "station": "Vrútky",
+          "arrival": 600,
+          "departure": 602
+        },
+        {
+          "station": "Žilina",
+          "arrival": 615,
+          "departure": 618
+        },
+        {
+          "station": "Považská Bystrica",
+          "arrival": 632,
+          "departure": 634
+        },
+        {
+          "station": "Trenčín",
+          "arrival": 645,
+          "departure": 647
+        },
+        {
+          "station": "Trnava",
+          "arrival": 660,
+          "departure": 662
+        },
+        {
+          "station": "Leopoldov",
+          "arrival": 666,
+          "departure": 667
+        },
+        {
+          "station": "Bratislava",
+          "arrival": 670,
+          "departure": 670
+        }
+      ]
+    },
+    {
+      "train_id": "R801",
+      "name": "Fast morning R Košice→Žilina",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Košice",
+          "arrival": 475,
+          "departure": 480
+        },
+        {
+          "station": "Prešov",
+          "arrival": 505,
+          "departure": 507
+        },
+        {
+          "station": "Poprad-Tatry",
+          "arrival": 545,
+          "departure": 547
+        },
+        {
+          "station": "Liptovský Mikuláš",
+          "arrival": 565,
+          "departure": 567
+        },
+        {
+          "station": "Vrútky",
+          "arrival": 585,
+          "departure": 587
+        },
+        {
+          "station": "Žilina",
+          "arrival": 600,
+          "departure": 600
+        }
+      ]
+    },
+    {
+      "train_id": "EC125",
+      "name": "Connecting EC Žilina→Bratislava (tight feasible transfer)",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Žilina",
+          "arrival": 600,
+          "departure": 605
+        },
+        {
+          "station": "Považská Bystrica",
+          "arrival": 615,
+          "departure": 617
+        },
+        {
+          "station": "Trenčín",
+          "arrival": 625,
+          "departure": 627
+        },
+        {
+          "station": "Trnava",
+          "arrival": 640,
+          "departure": 642
+        },
+        {
+          "station": "Leopoldov",
+          "arrival": 646,
+          "departure": 647
+        },
+        {
+          "station": "Bratislava",
+          "arrival": 650,
+          "departure": 650
+        }
+      ]
+    },
+    {
+      "train_id": "R810",
+      "name": "Mid-morning R Košice→Žilina (later window)",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Košice",
+          "arrival": 535,
+          "departure": 540
+        },
+        {
+          "station": "Poprad-Tatry",
+          "arrival": 600,
+          "departure": 602
+        },
+        {
+          "station": "Žilina",
+          "arrival": 655,
+          "departure": 655
+        }
+      ]
+    },
+    {
+      "train_id": "Os4210",
+      "name": "Regional Prešov→Poprad-Tatry",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Prešov",
+          "arrival": 520,
+          "departure": 525
+        },
+        {
+          "station": "Poprad-Tatry",
+          "arrival": 575,
+          "departure": 575
+        }
+      ]
+    },
+    {
+      "train_id": "IC512",
+      "name": "Afternoon return Bratislava→Košice",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Bratislava",
+          "arrival": 780,
+          "departure": 785
+        },
+        {
+          "station": "Trnava",
+          "arrival": 800,
+          "departure": 802
+        },
+        {
+          "station": "Trenčín",
+          "arrival": 820,
+          "departure": 822
+        },
+        {
+          "station": "Žilina",
+          "arrival": 850,
+          "departure": 853
+        },
+        {
+          "station": "Poprad-Tatry",
+          "arrival": 910,
+          "departure": 912
+        },
+        {
+          "station": "Košice",
+          "arrival": 980,
+          "departure": 980
+        }
+      ]
+    },
+    {
+      "train_id": "EN477",
+      "name": "Night EN Žilina→Bratislava (midnight crossover)",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Žilina",
+          "arrival": 1390,
+          "departure": 1395
+        },
+        {
+          "station": "Trenčín",
+          "arrival": 1440,
+          "departure": 1442
+        },
+        {
+          "station": "Trnava",
+          "arrival": 1490,
+          "departure": 1492
+        },
+        {
+          "station": "Bratislava",
+          "arrival": 1530,
+          "departure": 1530
+        }
+      ]
+    },
+    {
+      "train_id": "R720",
+      "name": "Evening R Trenčín→Bratislava",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Trenčín",
+          "arrival": 1080,
+          "departure": 1085
+        },
+        {
+          "station": "Trnava",
+          "arrival": 1110,
+          "departure": 1112
+        },
+        {
+          "station": "Bratislava",
+          "arrival": 1135,
+          "departure": 1135
+        }
+      ]
+    },
+    {
+      "train_id": "R845",
+      "name": "Midday R Poprad-Tatry→Bratislava (extra transfer options)",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Poprad-Tatry",
+          "arrival": 600,
+          "departure": 605
+        },
+        {
+          "station": "Vrútky",
+          "arrival": 650,
+          "departure": 652
+        },
+        {
+          "station": "Žilina",
+          "arrival": 670,
+          "departure": 673
+        },
+        {
+          "station": "Trenčín",
+          "arrival": 705,
+          "departure": 707
+        },
+        {
+          "station": "Bratislava",
+          "arrival": 760,
+          "departure": 760
+        }
+      ]
+    },
+    {
+      "train_id": "Os4301",
+      "name": "Regional Košice→Prešov shuttle",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Košice",
+          "arrival": 500,
+          "departure": 505
+        },
+        {
+          "station": "Prešov",
+          "arrival": 535,
+          "departure": 535
+        }
+      ]
+    },
+    {
+      "train_id": "EC130",
+      "name": "Afternoon EC Žilina→Bratislava",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Žilina",
+          "arrival": 700,
+          "departure": 705
+        },
+        {
+          "station": "Trenčín",
+          "arrival": 730,
+          "departure": 732
+        },
+        {
+          "station": "Trnava",
+          "arrival": 750,
+          "departure": 752
+        },
+        {
+          "station": "Bratislava",
+          "arrival": 775,
+          "departure": 775
+        }
+      ]
+    },
+    {
+      "train_id": "IC522",
+      "name": "Slow morning IC Košice→Bratislava",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Košice",
+          "arrival": 505,
+          "departure": 510
+        },
+        {
+          "station": "Prešov",
+          "arrival": 545,
+          "departure": 548
+        },
+        {
+          "station": "Poprad-Tatry",
+          "arrival": 600,
+          "departure": 603
+        },
+        {
+          "station": "Žilina",
+          "arrival": 670,
+          "departure": 673
+        },
+        {
+          "station": "Trenčín",
+          "arrival": 705,
+          "departure": 708
+        },
+        {
+          "station": "Trnava",
+          "arrival": 725,
+          "departure": 727
+        },
+        {
+          "station": "Bratislava",
+          "arrival": 720,
+          "departure": 720
+        }
+      ]
+    },
+    {
+      "train_id": "IC524",
+      "name": "Semi-fast morning IC Košice→Bratislava",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Košice",
+          "arrival": 488,
+          "departure": 495
+        },
+        {
+          "station": "Poprad-Tatry",
+          "arrival": 555,
+          "departure": 557
+        },
+        {
+          "station": "Žilina",
+          "arrival": 615,
+          "departure": 618
+        },
+        {
+          "station": "Trenčín",
+          "arrival": 650,
+          "departure": 652
+        },
+        {
+          "station": "Bratislava",
+          "arrival": 690,
+          "departure": 690
+        }
+      ]
+    },
+    {
+      "train_id": "IC526",
+      "name": "Late-window IC Košice→Bratislava",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Košice",
+          "arrival": 560,
+          "departure": 565
+        },
+        {
+          "station": "Žilina",
+          "arrival": 675,
+          "departure": 678
+        },
+        {
+          "station": "Trenčín",
+          "arrival": 710,
+          "departure": 712
+        },
+        {
+          "station": "Bratislava",
+          "arrival": 760,
+          "departure": 760
+        }
+      ]
+    },
+    {
+      "train_id": "R802",
+      "name": "Morning R Košice→Žilina (wave 2)",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Košice",
+          "arrival": 485,
+          "departure": 490
+        },
+        {
+          "station": "Prešov",
+          "arrival": 515,
+          "departure": 517
+        },
+        {
+          "station": "Poprad-Tatry",
+          "arrival": 555,
+          "departure": 557
+        },
+        {
+          "station": "Vrútky",
+          "arrival": 590,
+          "departure": 592
+        },
+        {
+          "station": "Žilina",
+          "arrival": 605,
+          "departure": 605
+        }
+      ]
+    },
+    {
+      "train_id": "EC126",
+      "name": "EC Žilina→Bratislava after R802",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Žilina",
+          "arrival": 605,
+          "departure": 615
+        },
+        {
+          "station": "Trenčín",
+          "arrival": 635,
+          "departure": 637
+        },
+        {
+          "station": "Trnava",
+          "arrival": 650,
+          "departure": 652
+        },
+        {
+          "station": "Bratislava",
+          "arrival": 655,
+          "departure": 655
+        }
+      ]
+    },
+    {
+      "train_id": "R806",
+      "name": "Fast sparse R Košice→Žilina",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Košice",
+          "arrival": 492,
+          "departure": 498
+        },
+        {
+          "station": "Poprad-Tatry",
+          "arrival": 548,
+          "departure": 549
+        },
+        {
+          "station": "Žilina",
+          "arrival": 598,
+          "departure": 598
+        }
+      ]
+    },
+    {
+      "train_id": "EC129",
+      "name": "Tight EC after R806",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Žilina",
+          "arrival": 598,
+          "departure": 604
+        },
+        {
+          "station": "Trenčín",
+          "arrival": 624,
+          "departure": 625
+        },
+        {
+          "station": "Bratislava",
+          "arrival": 656,
+          "departure": 656
+        }
+      ]
+    },
+    {
+      "train_id": "R803",
+      "name": "Morning R Košice→Žilina (wave 3)",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Košice",
+          "arrival": 495,
+          "departure": 500
+        },
+        {
+          "station": "Poprad-Tatry",
+          "arrival": 560,
+          "departure": 562
+        },
+        {
+          "station": "Žilina",
+          "arrival": 620,
+          "departure": 620
+        }
+      ]
+    },
+    {
+      "train_id": "EC127",
+      "name": "EC Žilina→Bratislava after R803",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Žilina",
+          "arrival": 620,
+          "departure": 630
+        },
+        {
+          "station": "Považská Bystrica",
+          "arrival": 642,
+          "departure": 644
+        },
+        {
+          "station": "Trenčín",
+          "arrival": 655,
+          "departure": 657
+        },
+        {
+          "station": "Bratislava",
+          "arrival": 680,
+          "departure": 680
+        }
+      ]
+    },
+    {
+      "train_id": "R804",
+      "name": "Morning R Košice→Poprad-Tatry",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Košice",
+          "arrival": 480,
+          "departure": 485
+        },
+        {
+          "station": "Prešov",
+          "arrival": 515,
+          "departure": 517
+        },
+        {
+          "station": "Poprad-Tatry",
+          "arrival": 560,
+          "departure": 560
+        }
+      ]
+    },
+    {
+      "train_id": "R860",
+      "name": "Through R Poprad-Tatry→Bratislava",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Poprad-Tatry",
+          "arrival": 560,
+          "departure": 570
+        },
+        {
+          "station": "Liptovský Mikuláš",
+          "arrival": 595,
+          "departure": 597
+        },
+        {
+          "station": "Žilina",
+          "arrival": 640,
+          "departure": 643
+        },
+        {
+          "station": "Trenčín",
+          "arrival": 680,
+          "departure": 682
+        },
+        {
+          "station": "Trnava",
+          "arrival": 700,
+          "departure": 702
+        },
+        {
+          "station": "Bratislava",
+          "arrival": 690,
+          "departure": 690
+        }
+      ]
+    },
+    {
+      "train_id": "Os4310",
+      "name": "Regional Košice→Prešov (morning)",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Košice",
+          "arrival": 478,
+          "departure": 482
+        },
+        {
+          "station": "Prešov",
+          "arrival": 512,
+          "departure": 512
+        }
+      ]
+    },
+    {
+      "train_id": "R820",
+      "name": "R Prešov→Žilina",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Prešov",
+          "arrival": 512,
+          "departure": 520
+        },
+        {
+          "station": "Poprad-Tatry",
+          "arrival": 565,
+          "departure": 567
+        },
+        {
+          "station": "Vrútky",
+          "arrival": 605,
+          "departure": 607
+        },
+        {
+          "station": "Žilina",
+          "arrival": 625,
+          "departure": 625
+        }
+      ]
+    },
+    {
+      "train_id": "EC128",
+      "name": "Late-morning EC Žilina→Bratislava",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Žilina",
+          "arrival": 625,
+          "departure": 635
+        },
+        {
+          "station": "Trenčín",
+          "arrival": 660,
+          "departure": 662
+        },
+        {
+          "station": "Trnava",
+          "arrival": 678,
+          "departure": 680
+        },
+        {
+          "station": "Bratislava",
+          "arrival": 705,
+          "departure": 705
+        }
+      ]
+    },
+    {
+      "train_id": "R811",
+      "name": "Frequency R Košice→Žilina (dep 515)",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Košice",
+          "arrival": 510,
+          "departure": 515
+        },
+        {
+          "station": "Poprad-Tatry",
+          "arrival": 575,
+          "departure": 577
+        },
+        {
+          "station": "Žilina",
+          "arrival": 630,
+          "departure": 630
+        }
+      ]
+    },
+    {
+      "train_id": "EC141",
+      "name": "Frequency EC Žilina→Bratislava (dep 640)",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Žilina",
+          "arrival": 630,
+          "departure": 640
+        },
+        {
+          "station": "Trenčín",
+          "arrival": 665,
+          "departure": 667
+        },
+        {
+          "station": "Bratislava",
+          "arrival": 695,
+          "departure": 695
+        }
+      ]
+    },
+    {
+      "train_id": "R812",
+      "name": "Frequency R Košice→Žilina (dep 530)",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Košice",
+          "arrival": 525,
+          "departure": 530
+        },
+        {
+          "station": "Poprad-Tatry",
+          "arrival": 590,
+          "departure": 592
+        },
+        {
+          "station": "Žilina",
+          "arrival": 645,
+          "departure": 645
+        }
+      ]
+    },
+    {
+      "train_id": "EC142",
+      "name": "Frequency EC Žilina→Bratislava (dep 655)",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Žilina",
+          "arrival": 645,
+          "departure": 655
+        },
+        {
+          "station": "Trenčín",
+          "arrival": 680,
+          "departure": 682
+        },
+        {
+          "station": "Bratislava",
+          "arrival": 710,
+          "departure": 710
+        }
+      ]
+    },
+    {
+      "train_id": "R813",
+      "name": "Frequency R Košice→Žilina (dep 545)",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Košice",
+          "arrival": 540,
+          "departure": 545
+        },
+        {
+          "station": "Poprad-Tatry",
+          "arrival": 605,
+          "departure": 607
+        },
+        {
+          "station": "Žilina",
+          "arrival": 660,
+          "departure": 660
+        }
+      ]
+    },
+    {
+      "train_id": "EC143",
+      "name": "Frequency EC Žilina→Bratislava (dep 670)",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Žilina",
+          "arrival": 660,
+          "departure": 670
+        },
+        {
+          "station": "Trenčín",
+          "arrival": 695,
+          "departure": 697
+        },
+        {
+          "station": "Bratislava",
+          "arrival": 725,
+          "departure": 725
+        }
+      ]
+    },
+    {
+      "train_id": "R814",
+      "name": "Frequency R Košice→Žilina (dep 560)",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Košice",
+          "arrival": 555,
+          "departure": 560
+        },
+        {
+          "station": "Poprad-Tatry",
+          "arrival": 620,
+          "departure": 622
+        },
+        {
+          "station": "Žilina",
+          "arrival": 675,
+          "departure": 675
+        }
+      ]
+    },
+    {
+      "train_id": "EC144",
+      "name": "Frequency EC Žilina→Bratislava (dep 685)",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Žilina",
+          "arrival": 675,
+          "departure": 685
+        },
+        {
+          "station": "Trenčín",
+          "arrival": 710,
+          "departure": 712
+        },
+        {
+          "station": "Bratislava",
+          "arrival": 740,
+          "departure": 740
+        }
+      ]
+    },
+    {
+      "train_id": "R815",
+      "name": "Frequency R Košice→Žilina (dep 575)",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Košice",
+          "arrival": 570,
+          "departure": 575
+        },
+        {
+          "station": "Poprad-Tatry",
+          "arrival": 635,
+          "departure": 637
+        },
+        {
+          "station": "Žilina",
+          "arrival": 690,
+          "departure": 690
+        }
+      ]
+    },
+    {
+      "train_id": "EC145",
+      "name": "Frequency EC Žilina→Bratislava (dep 700)",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Žilina",
+          "arrival": 690,
+          "departure": 700
+        },
+        {
+          "station": "Trenčín",
+          "arrival": 725,
+          "departure": 727
+        },
+        {
+          "station": "Bratislava",
+          "arrival": 755,
+          "departure": 755
+        }
+      ]
+    },
+    {
+      "train_id": "Os4501",
+      "name": "Shuttle Žilina→Trenčín",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Žilina",
+          "arrival": 610,
+          "departure": 615
+        },
+        {
+          "station": "Považská Bystrica",
+          "arrival": 628,
+          "departure": 630
+        },
+        {
+          "station": "Trenčín",
+          "arrival": 645,
+          "departure": 645
+        }
+      ]
+    },
+    {
+      "train_id": "Os4502",
+      "name": "Shuttle Trenčín→Bratislava",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Trenčín",
+          "arrival": 650,
+          "departure": 655
+        },
+        {
+          "station": "Trnava",
+          "arrival": 675,
+          "departure": 677
+        },
+        {
+          "station": "Leopoldov",
+          "arrival": 682,
+          "departure": 683
+        },
+        {
+          "station": "Bratislava",
+          "arrival": 700,
+          "departure": 700
+        }
+      ]
+    },
+    {
+      "train_id": "R870",
+      "name": "Late window R Košice→Bratislava semi-direct",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Košice",
+          "arrival": 550,
+          "departure": 555
+        },
+        {
+          "station": "Žilina",
+          "arrival": 665,
+          "departure": 668
+        },
+        {
+          "station": "Trenčín",
+          "arrival": 700,
+          "departure": 702
+        },
+        {
+          "station": "Bratislava",
+          "arrival": 745,
+          "departure": 745
+        }
+      ]
+    },
+    {
+      "train_id": "EC131",
+      "name": "Evening EC Žilina→Bratislava",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Žilina",
+          "arrival": 1200,
+          "departure": 1205
+        },
+        {
+          "station": "Trenčín",
+          "arrival": 1235,
+          "departure": 1237
+        },
+        {
+          "station": "Trnava",
+          "arrival": 1260,
+          "departure": 1262
+        },
+        {
+          "station": "Bratislava",
+          "arrival": 1285,
+          "departure": 1285
+        }
+      ]
+    },
+    {
+      "train_id": "R730",
+      "name": "Late evening R Žilina→Bratislava",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Žilina",
+          "arrival": 1320,
+          "departure": 1325
+        },
+        {
+          "station": "Trenčín",
+          "arrival": 1360,
+          "departure": 1362
+        },
+        {
+          "station": "Bratislava",
+          "arrival": 1410,
+          "departure": 1410
+        }
+      ]
+    },
+    {
+      "train_id": "Os4600",
+      "name": "Night feeder Trenčín→Bratislava",
+      "day": "D",
+      "stops": [
+        {
+          "station": "Trenčín",
+          "arrival": 1450,
+          "departure": 1455
+        },
+        {
+          "station": "Trnava",
+          "arrival": 1495,
+          "departure": 1497
+        },
+        {
+          "station": "Bratislava",
+          "arrival": 1525,
+          "departure": 1525
+        }
+      ]
+    }
+  ]
+}

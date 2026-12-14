@@ -1,0 +1,339 @@
+{
+  "design_version_before": "2.2-operators",
+  "instance_id": "KE_BA_morning",
+  "eval_budget": 5000,
+  "tune_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "confirm_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "elapsed_s": 309.9239179000142,
+  "sa": {
+    "n_screened": 27,
+    "baseline": {
+      "mean_f": 167.0,
+      "std_f": 0.0,
+      "best_f": 167.0,
+      "feasibility_rate": 1.0,
+      "mean_time_s": 0.6115559099940583,
+      "n_runs": 10
+    },
+    "confirm": [
+      {
+        "params": {
+          "t0": 50.0,
+          "alpha": 0.95,
+          "proposals_per_temp": 100,
+          "t_min": 0.001
+        },
+        "screen_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "confirm_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "score": {
+          "mean_f": 167.0,
+          "std_f": 0.0,
+          "best_f": 167.0,
+          "feasibility_rate": 1.0,
+          "mean_time_s": 0.6105018999893218,
+          "n_runs": 10
+        }
+      },
+      {
+        "params": {
+          "t0": 20.0,
+          "alpha": 0.9,
+          "proposals_per_temp": 50,
+          "t_min": 0.001
+        },
+        "screen_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "confirm_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "score": {
+          "mean_f": 167.0,
+          "std_f": 0.0,
+          "best_f": 167.0,
+          "feasibility_rate": 1.0,
+          "mean_time_s": 0.6465095000050496,
+          "n_runs": 10
+        }
+      },
+      {
+        "params": {
+          "t0": 20.0,
+          "alpha": 0.9,
+          "proposals_per_temp": 100,
+          "t_min": 0.001
+        },
+        "screen_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "confirm_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "score": {
+          "mean_f": 167.0,
+          "std_f": 0.0,
+          "best_f": 167.0,
+          "feasibility_rate": 1.0,
+          "mean_time_s": 0.6370312499930151,
+          "n_runs": 10
+        }
+      }
+    ],
+    "best": {
+      "params": {
+        "t0": 50.0,
+        "alpha": 0.95,
+        "proposals_per_temp": 100,
+        "t_min": 0.001
+      },
+      "screen_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "confirm_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "score": {
+        "mean_f": 167.0,
+        "std_f": 0.0,
+        "best_f": 167.0,
+        "feasibility_rate": 1.0,
+        "mean_time_s": 0.6105018999893218,
+        "n_runs": 10
+      }
+    }
+  },
+  "aco": {
+    "n_screened": 54,
+    "baseline": {
+      "mean_f": 171.0,
+      "std_f": 4.163331998932265,
+      "best_f": 167.0,
+      "feasibility_rate": 1.0,
+      "mean_time_s": 0.6424854400043841,
+      "n_runs": 10
+    },
+    "confirm": [
+      {
+        "params": {
+          "n_ants": 10,
+          "alpha": 0.5,
+          "beta": 1.0,
+          "rho": 0.05,
+          "gamma": 30.0,
+          "tau0": 1.0
+        },
+        "screen_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "confirm_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "score": {
+          "mean_f": 167.0,
+          "std_f": 0.0,
+          "best_f": 167.0,
+          "feasibility_rate": 1.0,
+          "mean_time_s": 0.7297623899998144,
+          "n_runs": 10
+        }
+      },
+      {
+        "params": {
+          "n_ants": 10,
+          "alpha": 0.5,
+          "beta": 1.0,
+          "rho": 0.1,
+          "gamma": 30.0,
+          "tau0": 1.0
+        },
+        "screen_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "confirm_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "score": {
+          "mean_f": 167.0,
+          "std_f": 0.0,
+          "best_f": 167.0,
+          "feasibility_rate": 1.0,
+          "mean_time_s": 0.7394836600054987,
+          "n_runs": 10
+        }
+      },
+      {
+        "params": {
+          "n_ants": 10,
+          "alpha": 0.5,
+          "beta": 2.0,
+          "rho": 0.2,
+          "gamma": 30.0,
+          "tau0": 1.0
+        },
+        "screen_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "confirm_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "score": {
+          "mean_f": 168.8,
+          "std_f": 2.8982753492378874,
+          "best_f": 167.0,
+          "feasibility_rate": 1.0,
+          "mean_time_s": 0.5963344900112133,
+          "n_runs": 10
+        }
+      }
+    ],
+    "best": {
+      "params": {
+        "n_ants": 10,
+        "alpha": 0.5,
+        "beta": 1.0,
+        "rho": 0.05,
+        "gamma": 30.0,
+        "tau0": 1.0
+      },
+      "screen_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "confirm_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "score": {
+        "mean_f": 167.0,
+        "std_f": 0.0,
+        "best_f": 167.0,
+        "feasibility_rate": 1.0,
+        "mean_time_s": 0.7297623899998144,
+        "n_runs": 10
+      }
+    }
+  }
+}

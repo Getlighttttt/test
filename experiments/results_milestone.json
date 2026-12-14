@@ -1,0 +1,1193 @@
+{
+  "design_version": "1.0-milestone-sa-aco",
+  "eval_budget": 5000,
+  "n_runs": 20,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "results": [
+    {
+      "method": "constructive_walk",
+      "instance_id": "KE_BA_morning",
+      "n_runs": 20,
+      "feasible_runs": 20,
+      "best_f": 185.0,
+      "mean_f": 185.0,
+      "std_f": 0.0,
+      "feasibility_rate": 1.0,
+      "mean_time_s": 0.11601857998757623,
+      "mean_evals": 5000.0,
+      "per_seed": [
+        {
+          "seed": 0,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.137954699981492,
+          "n_accepted": 3036,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 1,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.17346079996787012,
+          "n_accepted": 2984,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 2,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.17819690000033006,
+          "n_accepted": 3062,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 3,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.13276459998451173,
+          "n_accepted": 2996,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 4,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.09906490001594648,
+          "n_accepted": 2994,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 5,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.0882580999750644,
+          "n_accepted": 3005,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 6,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.08462450001388788,
+          "n_accepted": 2950,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 7,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.08143579994793981,
+          "n_accepted": 3018,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 8,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.11593199998605996,
+          "n_accepted": 3012,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 9,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.11092919996008277,
+          "n_accepted": 3013,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 10,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.15763079997850582,
+          "n_accepted": 3057,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 11,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.1282348000095226,
+          "n_accepted": 3054,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 12,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.09874089999357238,
+          "n_accepted": 3094,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 13,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.10922350001055747,
+          "n_accepted": 3074,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 14,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.08212310000089929,
+          "n_accepted": 3073,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 15,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.08064529998227954,
+          "n_accepted": 2939,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 16,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.07641969999531284,
+          "n_accepted": 2984,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 17,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.12237890000687912,
+          "n_accepted": 2986,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 18,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.16083099995739758,
+          "n_accepted": 3021,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 19,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.10152209998341277,
+          "n_accepted": 3027,
+          "n_proposed": 5000
+        }
+      ]
+    },
+    {
+      "method": "sa",
+      "instance_id": "KE_BA_morning",
+      "n_runs": 20,
+      "feasible_runs": 20,
+      "best_f": 185.0,
+      "mean_f": 185.0,
+      "std_f": 0.0,
+      "feasibility_rate": 1.0,
+      "mean_time_s": 0.14199406500265468,
+      "mean_evals": 5000.0,
+      "per_seed": [
+        {
+          "seed": 0,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.14263120002578944,
+          "n_accepted": 495,
+          "n_proposed": 5991
+        },
+        {
+          "seed": 1,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.14035450003575534,
+          "n_accepted": 510,
+          "n_proposed": 5941
+        },
+        {
+          "seed": 2,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.13492020004196092,
+          "n_accepted": 515,
+          "n_proposed": 6005
+        },
+        {
+          "seed": 3,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.23251419997541234,
+          "n_accepted": 580,
+          "n_proposed": 5920
+        },
+        {
+          "seed": 4,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.18708760000299662,
+          "n_accepted": 536,
+          "n_proposed": 5961
+        },
+        {
+          "seed": 5,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.1334936000057496,
+          "n_accepted": 519,
+          "n_proposed": 5955
+        },
+        {
+          "seed": 6,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.13856999995186925,
+          "n_accepted": 534,
+          "n_proposed": 6036
+        },
+        {
+          "seed": 7,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.13246360002085567,
+          "n_accepted": 585,
+          "n_proposed": 5919
+        },
+        {
+          "seed": 8,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.13126769999507815,
+          "n_accepted": 530,
+          "n_proposed": 5984
+        },
+        {
+          "seed": 9,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.1375844000140205,
+          "n_accepted": 548,
+          "n_proposed": 5986
+        },
+        {
+          "seed": 10,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.13210709998384118,
+          "n_accepted": 580,
+          "n_proposed": 5891
+        },
+        {
+          "seed": 11,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.13854759995592758,
+          "n_accepted": 506,
+          "n_proposed": 5947
+        },
+        {
+          "seed": 12,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.14054950000718236,
+          "n_accepted": 540,
+          "n_proposed": 5995
+        },
+        {
+          "seed": 13,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.12923010002123192,
+          "n_accepted": 566,
+          "n_proposed": 5917
+        },
+        {
+          "seed": 14,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.12598730000900105,
+          "n_accepted": 516,
+          "n_proposed": 5952
+        },
+        {
+          "seed": 15,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.13871699996525422,
+          "n_accepted": 537,
+          "n_proposed": 5930
+        },
+        {
+          "seed": 16,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.12597019999520853,
+          "n_accepted": 570,
+          "n_proposed": 5940
+        },
+        {
+          "seed": 17,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.12408370000775903,
+          "n_accepted": 545,
+          "n_proposed": 6018
+        },
+        {
+          "seed": 18,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.13685330003499985,
+          "n_accepted": 521,
+          "n_proposed": 5958
+        },
+        {
+          "seed": 19,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.13694850000320002,
+          "n_accepted": 583,
+          "n_proposed": 5904
+        }
+      ]
+    },
+    {
+      "method": "aco",
+      "instance_id": "KE_BA_morning",
+      "n_runs": 20,
+      "feasible_runs": 20,
+      "best_f": 185.0,
+      "mean_f": 185.0,
+      "std_f": 0.0,
+      "feasibility_rate": 1.0,
+      "mean_time_s": 0.12265895000309683,
+      "mean_evals": 5000.0,
+      "per_seed": [
+        {
+          "seed": 0,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.12042519997339696,
+          "n_accepted": 4802,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 1,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.11452829994959757,
+          "n_accepted": 4780,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 2,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.13853810000000522,
+          "n_accepted": 4810,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 3,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.11651720001827925,
+          "n_accepted": 4813,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 4,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.1110509000136517,
+          "n_accepted": 4810,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 5,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.1096057000104338,
+          "n_accepted": 4791,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 6,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.1127264000242576,
+          "n_accepted": 4815,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 7,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.11834970000199974,
+          "n_accepted": 4800,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 8,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.12396520003676414,
+          "n_accepted": 4809,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 9,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.11273530003381893,
+          "n_accepted": 4809,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 10,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.10823759995400906,
+          "n_accepted": 4817,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 11,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.11033830000087619,
+          "n_accepted": 4804,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 12,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.11130300001241267,
+          "n_accepted": 4812,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 13,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.11092740000458434,
+          "n_accepted": 4805,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 14,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.1227593999938108,
+          "n_accepted": 4786,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 15,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.11805849999655038,
+          "n_accepted": 4789,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 16,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.11441079998621717,
+          "n_accepted": 4803,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 17,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.16436500003328547,
+          "n_accepted": 4815,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 18,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.16005070001119748,
+          "n_accepted": 4808,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 19,
+          "is_feasible": true,
+          "best_f": 185.0,
+          "n_evals": 5000,
+          "time_s": 0.15428630000678822,
+          "n_accepted": 4794,
+          "n_proposed": 5000
+        }
+      ]
+    },
+    {
+      "method": "constructive_walk",
+      "instance_id": "ZA_BA_midnight",
+      "n_runs": 20,
+      "feasible_runs": 20,
+      "best_f": 135.0,
+      "mean_f": 135.0,
+      "std_f": 0.0,
+      "feasibility_rate": 1.0,
+      "mean_time_s": 0.04168028499698266,
+      "mean_evals": 5000.0,
+      "per_seed": [
+        {
+          "seed": 0,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.044810299994423985,
+          "n_accepted": 1659,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 1,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.04164089995902032,
+          "n_accepted": 1692,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 2,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.041627699974924326,
+          "n_accepted": 1676,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 3,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.04304899997077882,
+          "n_accepted": 1646,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 4,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.04215759999351576,
+          "n_accepted": 1695,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 5,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.03877829998964444,
+          "n_accepted": 1652,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 6,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.04403200000524521,
+          "n_accepted": 1671,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 7,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.03851850004866719,
+          "n_accepted": 1621,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 8,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.04273069999180734,
+          "n_accepted": 1682,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 9,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.04153129999758676,
+          "n_accepted": 1692,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 10,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.038250700046774,
+          "n_accepted": 1686,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 11,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.03907479997724295,
+          "n_accepted": 1646,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 12,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.0393229000037536,
+          "n_accepted": 1648,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 13,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.042990999994799495,
+          "n_accepted": 1640,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 14,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.04015000001527369,
+          "n_accepted": 1615,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 15,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.04252929997164756,
+          "n_accepted": 1573,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 16,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.04202170000644401,
+          "n_accepted": 1647,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 17,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.044408800022210926,
+          "n_accepted": 1676,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 18,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.04552819998934865,
+          "n_accepted": 1673,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 19,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.04045199998654425,
+          "n_accepted": 1614,
+          "n_proposed": 5000
+        }
+      ]
+    },
+    {
+      "method": "sa",
+      "instance_id": "ZA_BA_midnight",
+      "n_runs": 20,
+      "feasible_runs": 20,
+      "best_f": 135.0,
+      "mean_f": 135.0,
+      "std_f": 0.0,
+      "feasibility_rate": 1.0,
+      "mean_time_s": 0.21049554500204976,
+      "mean_evals": 5000.0,
+      "per_seed": [
+        {
+          "seed": 0,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.21407449996331707,
+          "n_accepted": 4995,
+          "n_proposed": 15001
+        },
+        {
+          "seed": 1,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.1966705999802798,
+          "n_accepted": 4998,
+          "n_proposed": 15098
+        },
+        {
+          "seed": 2,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.18730400002095848,
+          "n_accepted": 4994,
+          "n_proposed": 15250
+        },
+        {
+          "seed": 3,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.18663790001301095,
+          "n_accepted": 4998,
+          "n_proposed": 15108
+        },
+        {
+          "seed": 4,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.20479129999876022,
+          "n_accepted": 4996,
+          "n_proposed": 14877
+        },
+        {
+          "seed": 5,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.22614889999385923,
+          "n_accepted": 4999,
+          "n_proposed": 15034
+        },
+        {
+          "seed": 6,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.19500520004658028,
+          "n_accepted": 4999,
+          "n_proposed": 14744
+        },
+        {
+          "seed": 7,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.18672900000819936,
+          "n_accepted": 4996,
+          "n_proposed": 14906
+        },
+        {
+          "seed": 8,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.18894930003443733,
+          "n_accepted": 4994,
+          "n_proposed": 14977
+        },
+        {
+          "seed": 9,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.19259209994925186,
+          "n_accepted": 4998,
+          "n_proposed": 14793
+        },
+        {
+          "seed": 10,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.2185124999959953,
+          "n_accepted": 4999,
+          "n_proposed": 15137
+        },
+        {
+          "seed": 11,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.19614040001761168,
+          "n_accepted": 4998,
+          "n_proposed": 15043
+        },
+        {
+          "seed": 12,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.1814604999963194,
+          "n_accepted": 4997,
+          "n_proposed": 15199
+        },
+        {
+          "seed": 13,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.2010207999846898,
+          "n_accepted": 4997,
+          "n_proposed": 15057
+        },
+        {
+          "seed": 14,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.1878836000105366,
+          "n_accepted": 4998,
+          "n_proposed": 14953
+        },
+        {
+          "seed": 15,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.2541962999966927,
+          "n_accepted": 4997,
+          "n_proposed": 15015
+        },
+        {
+          "seed": 16,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.23277250002138317,
+          "n_accepted": 4990,
+          "n_proposed": 14857
+        },
+        {
+          "seed": 17,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.3435137000051327,
+          "n_accepted": 4999,
+          "n_proposed": 15240
+        },
+        {
+          "seed": 18,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.202760300016962,
+          "n_accepted": 4997,
+          "n_proposed": 15026
+        },
+        {
+          "seed": 19,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.21274749998701736,
+          "n_accepted": 4999,
+          "n_proposed": 14835
+        }
+      ]
+    },
+    {
+      "method": "aco",
+      "instance_id": "ZA_BA_midnight",
+      "n_runs": 20,
+      "feasible_runs": 20,
+      "best_f": 135.0,
+      "mean_f": 135.0,
+      "std_f": 0.0,
+      "feasibility_rate": 1.0,
+      "mean_time_s": 0.061842459993204105,
+      "mean_evals": 5000.0,
+      "per_seed": [
+        {
+          "seed": 0,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.05525299999862909,
+          "n_accepted": 4931,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 1,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.048705600027460605,
+          "n_accepted": 4932,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 2,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.04686579998815432,
+          "n_accepted": 4936,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 3,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.04866380000021309,
+          "n_accepted": 4924,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 4,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.05778590001864359,
+          "n_accepted": 4943,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 5,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.05126460001338273,
+          "n_accepted": 4945,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 6,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.06244659994263202,
+          "n_accepted": 4923,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 7,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.06509859999641776,
+          "n_accepted": 4927,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 8,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.06047049997141585,
+          "n_accepted": 4931,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 9,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.060066299978643656,
+          "n_accepted": 4924,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 10,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.07542189996456727,
+          "n_accepted": 4938,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 11,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.07008109998423606,
+          "n_accepted": 4951,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 12,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.06709869997575879,
+          "n_accepted": 4933,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 13,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.05279839999275282,
+          "n_accepted": 4939,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 14,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.06822620000457391,
+          "n_accepted": 4941,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 15,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.0606631999835372,
+          "n_accepted": 4946,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 16,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.06487950001610443,
+          "n_accepted": 4946,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 17,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.058128600008785725,
+          "n_accepted": 4942,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 18,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.08545759995467961,
+          "n_accepted": 4935,
+          "n_proposed": 5000
+        },
+        {
+          "seed": 19,
+          "is_feasible": true,
+          "best_f": 135.0,
+          "n_evals": 5000,
+          "time_s": 0.07747330004349351,
+          "n_accepted": 4957,
+          "n_proposed": 5000
+        }
+      ]
+    }
+  ]
+}
